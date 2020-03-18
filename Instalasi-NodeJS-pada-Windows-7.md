@@ -12,7 +12,7 @@ Bisa melakukan pengembangan dengan produktif baik di backend maupun di frontend 
    - memahami bahwa Installer NodeJS akan melakukan pengesetan otomatis Path NPM / Node pada environment variable Windows.
    - klik next dan tunggu hingga instalasi usai.
 4. Hasil 
-   ![nodeJS](https://user-images.githubusercontent.com/62321356/76935782-4bd1c800-6924-11ea-819c-90e06cd5b360.png)
+   ![nodejss](https://user-images.githubusercontent.com/62321356/76936061-d1ee0e80-6924-11ea-9ce4-4baad28a7148.png)
 
 
 
