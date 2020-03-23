@@ -19,7 +19,7 @@ membuat localproject pada komputer lalu bikin file tekweb didalamnya.
 
 ![4](https://user-images.githubusercontent.com/62321356/77312825-4ebe2580-6d35-11ea-991b-948bdd6e5600.png)
 
- menjalankan ng erve --o
+ menjalankan ng serve --o
 ![5dulu](https://user-images.githubusercontent.com/62321356/77312830-4fef5280-6d35-11ea-804b-713452a90e02.png)
 
  membuka local project>tekweb>src>app >edit app.component
