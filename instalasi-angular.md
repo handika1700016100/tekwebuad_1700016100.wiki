@@ -1,4 +1,10 @@
-Persiapan*
+**Persiapan**
+ 
+1. Node, versi yang dibutuhkan adalah 6.9.0+. Bia menuju ke https://nodej.org/en untuk dapat mendownload dan mengintal
+    nodej. ikuti saja alurnya.
+2. Npm (node package manager). Versi yang dibutuhkan adalah 3+
+3. Git untuk memastikan versi node dan bukti bahwa node telah terinstal dapat digunakan sesuai perintah.
+  
 
 ![1](https://user-images.githubusercontent.com/62321356/77312837-51b91600-6d35-11ea-9fe5-24dd3540e64c.png)
 
